@@ -1,0 +1,10 @@
+{
+  "applinks": {
+    "details": [
+      {
+        "appIDs": ["6WW4CGFU4X.com.skockharvej.togbane"],
+        "components": [{ "/": "/togbane/*", "comment": "Links to layouts" }]
+      }
+    ]
+  }
+}
